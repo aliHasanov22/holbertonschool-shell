@@ -22,5 +22,8 @@ shell io redirections and filters
 | `17-hidethisword` | Display `/etc/passwd` lines that do not contain `bin`. |
 | `18-letteronly` | Display `/etc/ssh/sshd_config` lines starting with a letter. |
 | `19-AZ` | Replace input `A` with `Z` and `c` with `e`. |
+| `20-hiago` | Remove `c` and `C` from input. |
+| `21-reverse` | Reverse each input line. |
+| `22-users_and_homes` | Display users and home directories from `/etc/passwd`, sorted by user. |
 
 
