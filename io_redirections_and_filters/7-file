@@ -1,3 +1,2 @@
 #!/bin/bash
-filename="\\*\\\\'\"Best School\"\\'\\\\*\$\?\\*\\*\\*\\*\\*:)"
-printf '%s\n' 'Best School' > "$filename"
+printf '%s\n' 'Best School' > "\\*\\\\'\"Best School\"\\'\\\\*\$\?\\*\\*\\*\\*\\*:)"
