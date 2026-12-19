@@ -25,5 +25,9 @@ shell io redirections and filters
 | `20-hiago` | Remove `c` and `C` from input. |
 | `21-reverse` | Reverse each input line. |
 | `22-users_and_homes` | Display users and home directories from `/etc/passwd`, sorted by user. |
+| `23-empty_casks` | List names of empty files and directories recursively. |
+| `24-gifs` | List `.gif` file names without extensions, sorted case-insensitively. |
+| `25-acrostic` | Decode a message from the first character of each input line. |
+| `26-the_biggest_fan` | List the 11 hosts with the most requests from TSV input. |
 
 
